@@ -1,4 +1,7 @@
 {
+  "spider": "",
+  "wallpaper": "",
+  "logo": "",
   "sites": [
     {
       "key": "iqiyizy",
@@ -54,5 +57,8 @@
   "lives": [],
   "parses": [],
   "rules": [],
-  "flags": []
+  "flags": [],
+  "doh": [],
+  "hosts": [],
+  "ads": []
 }
