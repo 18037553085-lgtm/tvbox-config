@@ -4,8 +4,18 @@
   "logo": "",
   "sites": [
     {
+      "key": "juliang",
+      "name": "巨量资源(首选)",
+      "type": 1,
+      "api": "https://api.juliang.live/api/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "changeable": 0
+    },
+    {
       "key": "feifan",
-      "name": "非凡资源(首选)",
+      "name": "非凡资源(次选)",
       "type": 1,
       "api": "https://api.ffzyapi.com/api.php/provide/vod/",
       "searchable": 1,
@@ -15,7 +25,7 @@
     },
     {
       "key": "iqiyi",
-      "name": "爱奇艺资源(次选)",
+      "name": "爱奇艺资源",
       "type": 1,
       "api": "https://iqiyizyapi.com/api.php/provide/vod/",
       "searchable": 1,
